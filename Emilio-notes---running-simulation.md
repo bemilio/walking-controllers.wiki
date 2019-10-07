@@ -1,7 +1,7 @@
 - yarpserver --write
 - new terminal: `gazebo -slibgazebo_yarp_clock.so`
-- new terminal: `YARP_CLOCK=/clock yarprobotinterface --config launch-wholebodydynamics.xml`
 - Put the icub model in the gazebo simulation
+- new terminal: `YARP_CLOCK=/clock yarprobotinterface --config launch-wholebodydynamics.xml`
 -  YARP_CLOCK=/clock yarprobotinterface --config launch-fbe-analogsens.xml   
 - new terminal:
       yarp rpc /wholeBodyDynamics/rpc
