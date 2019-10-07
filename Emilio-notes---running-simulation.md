@@ -6,10 +6,9 @@
 - new terminal:
       yarp rpc /wholeBodyDynamics/rpc
                >> resetOffset all
-               exit
-- YARP_CLOCK=/clock WalkingModule
-
-
+      (you can close the terminal)
+- new terminal: `YARP_CLOCK=/clock WalkingLoggerModule`
+- new terminal: YARP_CLOCK=/clock WalkingModule
 
 communicate with the WalkingModule:
 
